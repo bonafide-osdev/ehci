@@ -1,0 +1,3 @@
+ehci: the driver for EHCI, which is what USB 2 controllers have. Anything slower that's plugged into one of their ports
+is given to the USB 1 controller that has the same port (see uhci), or is behind a hub that's in the chipset.
+Most of what isn't about the controller itself is in libusbhost.
